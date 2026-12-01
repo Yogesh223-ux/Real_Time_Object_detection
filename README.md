@@ -1,5 +1,3 @@
-# Real_Time_Object_detection
-Built and evaluated machine learning and AI models using Python, Scikit-learn, PyTorch, TensorFlow, YOLOv8, and Stable Diffusion. Developed projects in computer vision, generative AI, and predictive modeling
 # 🚀 Real-Time Object Detection Using YOLOv8
 
 A Python-based **Real-Time Object Detection System** that uses YOLOv8 and OpenCV to detect and identify objects through a live webcam feed. The project supports multiple YOLOv8 model variants, allowing users to experiment with different model sizes and compare their detection performance.
